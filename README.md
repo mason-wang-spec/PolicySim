@@ -55,7 +55,7 @@ Works with any Anthropic-compatible API. Built-in presets for Anthropic (Claude)
 ## Quick Start
 
 ```bash
-git clone https://github.com/wangyaominde/PolicySim.git
+git clone https://github.com/mason-wang-spec/PolicySim.git
 cd PolicySim
 npm install
 npm run dev
@@ -134,7 +134,7 @@ PolicySim 是一个 LLM 驱动的多智能体仿真平台。你描述一个场�
 ## 快速开始
 
 ```bash
-git clone https://github.com/wangyaominde/PolicySim.git
+git clone https://github.com/mason-wang-spec/PolicySim.git
 cd PolicySim
 npm install
 npm run dev
